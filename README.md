@@ -1,6 +1,6 @@
 # Data analyst portfolio featuring real-world analytics projects
 
-### Credit Risk Analysis (Lending Club)
+### 1. Credit Risk Analysis (Lending Club)
 
 End-to-end credit risk analysis using LendingClub loan data.  
 Built data pipelines in Python and SQL, and created interactive Tableau dashboards to analyze borrower grade risk, charge-off behavior, and pricing vs default risk.
